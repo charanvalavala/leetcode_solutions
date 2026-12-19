@@ -3,13 +3,13 @@ public:
     vector<int> runningSum(vector<int>& nums) {
 
         int n = nums.size();
-        vector<int> ans(n);
+        vector<int> ans;
         int sum =0;
                                                             
         for(int i=0;i<n;i++)
         {
             sum = sum + nums[i];
-            ans[i]=sum;
+            ans.push_back(sum);
         }
         return ans;
     }
